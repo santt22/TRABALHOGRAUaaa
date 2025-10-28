@@ -1,0 +1,32 @@
+/* style.css - estilos básicos para o Help Desk demo */
+:root{
+  --bg:#f6f8fa; --card:#ffffff; --accent:#2b6ef6; --danger:#d9534f; --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);color:#111;margin:0}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ee}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.admin-hint{font-size:0.9rem;color:var(--muted)}
+.page-main{display:flex;gap:24px;align-items:flex-start;padding:24px}
+.left{flex:1;min-width:280px}
+.right{flex:2;min-width:320px}
+h1,h2{margin:0 0 12px}
+.report-form input,.report-form textarea{width:100%;padding:10px;margin-bottom:10px;border:1px solid #d1d5db;border-radius:6px;background:#fff}
+.report-form textarea{min-height:120px;resize:vertical}
+.btn{padding:8px 12px;border-radius:6px;border:0;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.warn{background:#f3b24f;color:#000}
+.btn.delete{background:var(--danger);color:#fff}
+.reports-list{list-style:none;padding:0;margin:0 0 20px}
+.report-item{display:flex;justify-content:space-between;align-items:center;background:var(--card);padding:12px;margin-bottom:10px;border-radius:8px;box-shadow:0 1px 2px rgba(16,24,40,0.04);border:1px solid #eef2f7}
+.report-item.done{opacity:0.8;background:linear-gradient(90deg,#f7f7f7,#ffffff)}
+.report-subject{font-weight:600}
+.report-meta{font-size:0.85rem;color:var(--muted);margin-top:6px}
+.report-actions button{margin-left:6px}
+.site-footer{padding:12px 0;background:transparent;color:var(--muted);text-align:center;border-top:1px solid #eee}
+
+@media(max-width:800px){
+  .page-main{flex-direction:column}
+  .site-header .container{flex-direction:column;gap:8px}
+}

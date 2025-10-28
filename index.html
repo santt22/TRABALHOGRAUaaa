@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Help Desk - Relatórios</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<header class="site-header">
+		<div class="container">
+			<h1>Help Desk</h1>
+		</div>
+	</header>
+
+	<main class="container page-main">
+		<section class="left">
+			<h2>Novo Relatório</h2>
+			<form id="report-form" class="report-form">
+				<input id="reporter-name" type="text" placeholder="Seu nome" required />
+				<input id="reporter-contact" type="text" placeholder="Email ou telefone" />
+				<input id="report-subject" type="text" placeholder="Assunto" required />
+				<textarea id="report-description" placeholder="Descreva o problema" required></textarea>
+				<button type="submit" class="btn primary">Enviar relatório</button>
+			</form>
+
+			<div class="controls">
+				<button id="clear-all" class="btn warn">Limpar todos (admin)</button>
+			</div>
+		</section>
+
+		<section class="right">
+			<h2>Relatórios Abertos</h2>
+			<ul id="reports-list" class="reports-list">
+				<!-- itens inseridos via JS -->
+			</ul>
+
+			<h2>Relatórios Concluídos</h2>
+			<ul id="completed-list" class="reports-list completed">
+				<!-- itens concluídos -->
+			</ul>
+		</section>
+
+		<template id="report-item-template">
+			<li class="report-item">
+				<div class="report-main">
+					<div class="report-subject"></div>
+					<div class="report-meta"></div>
+				</div>
+				<div class="report-actions">
+					<button class="btn details">Detalhes</button>
+					<button class="btn complete">Marcar como concluído</button>
+					<button class="btn delete">Excluir</button>
+				</div>
+			</li>
+		</template>
+
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">&copy; Help Desk - Demo local</div>
+	</footer>
+
+	<script src="scripts.js"></script>
+</body>
+
+</html>
